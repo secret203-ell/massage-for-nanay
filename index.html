@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Untuk Naylaa</title>
+  <style>
+    body{
+      margin:0;
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+      background:linear-gradient(135deg,#1f3d2b,#3e6b50); /* hijau lembut */
+    }
+    .card{
+      background:rgba(255,255,255,0.95);
+      padding:32px;
+      max-width:420px;
+      border-radius:22px;
+      box-shadow:0 15px 35px rgba(0,0,0,.25);
+      text-align:center;
+    }
+    h1{ color:#2f6b4f; margin-bottom:14px; }
+    .heart{ font-size:36px; margin-bottom:6px; }
+    button{
+      margin-top:10px;
+      padding:12px 26px;
+      border:none;
+      border-radius:30px;
+      background:#2f6b4f;
+      color:#fff;
+      font-size:15px;
+      cursor:pointer;
+    }
+    button:hover{ background:#25533e; }
+    .line{
+      margin-top:14px;
+      color:#444;
+      font-size:15.5px;
+      line-height:1.9;
+      opacity:0;
+      transform:translateY(6px);
+      transition:opacity .8s ease, transform .8s ease;
+    }
+    .line.show{
+      opacity:1;
+      transform:translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="heart">🌿</div>
+    <h1>haii naylaa</h1>
+
+    <button onclick="start()">buka pelan-pelan yaa</button>
+
+    <div id="lines">
+      <div class="line">naylaa, aku gatau apaa ygg bikinnn naylaaa jadii cuekk beginii,</div>
+      <div class="line">kalauuu adaa somethingg atauu cerita pliss kasih tauu akuu yaa,</div>
+      <div class="line">maybe klo nya ak ada salahh akuu mintaa maaff,</div>
+      <div class="line">okaii nanayyy byee byeee❤️‍🩹❤️‍🩹</div>
+    </div>
+  </div>
+
+  <script>
+    function start(){
+      const lines = document.querySelectorAll('.line');
+      lines.forEach((el, i) => {
+        setTimeout(() => el.classList.add('show'), i * 1200);
+      });
+    }
+  </script>
+
+</body>
+</html>
